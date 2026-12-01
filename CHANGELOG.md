@@ -2,6 +2,10 @@
 
 ## [Unreleased](https://github.com/schemathesis/schemathesis/compare/v4.35.3...HEAD) - TBD
 
+### :rocket: Added
+
+- Coverage phase probes for server errors on an `Accept` header naming a media type the operation does not produce.
+
 ## [4.35.3](https://github.com/schemathesis/schemathesis/compare/v4.35.2...v4.35.3) - 2026-12-09
 
 ### :bug: Fixed
